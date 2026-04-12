@@ -1,6 +1,5 @@
 {
   "dependencies": {
-    "express": "latest",
-    "picomatch": "2.3.2"
+    "express": "5.2.1"
   }
 }
