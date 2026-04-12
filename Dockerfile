@@ -1,5 +1,7 @@
 FROM node:25.9.0-alpine3.22
 
+RUN apk upgrade
+
 WORKDIR /app
 
 COPY . .
